@@ -1,0 +1,31 @@
+Package: blossomsr
+Title: Planning a Trip Around the Cherry Blossoms
+Version: 0.1.0
+Authors@R: c(
+    person("Kim", "Bridges", email = "kim.bridges@gmail.com", role = c("aut", "cre")),
+    person("Claude", role = "aut", comment = "Anthropic; collaborative development"))
+Description: Data and tools from the document 'Seeing the Blossoms'. Sixteen
+    years of first-flowering and full-bloom dates for Tokyo and Kyoto, the
+    Japan Meteorological Agency's flowering record back to 1953 and daily
+    station temperatures; functions that score a trip plan by its good-viewing
+    days; a two-step estimate of the first-flowering date (a winter step, then
+    a sum of spring warmth), with a replay of past seasons that shows how
+    early the date can be known; and one fig_*() function for each figure in
+    the document.
+License: MIT + file LICENSE
+URL: https://github.com/kimbridges/blossomsr
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1)
+Imports:
+    ggplot2,
+    grid,
+    stats
+Suggests:
+    ggrepel,
+    maptiles,
+    sf,
+    tidyterra
+Config/roxygen2/version: 8.1.1
