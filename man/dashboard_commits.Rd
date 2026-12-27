@@ -15,6 +15,6 @@ dashboard_commits
 }
 \description{
 Each change made to the repository that holds the dashboard's data files,
-as it stood on 2026-12-25.
+as it stood on 2026-12-26.
 }
 \keyword{datasets}

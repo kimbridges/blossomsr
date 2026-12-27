@@ -243,7 +243,7 @@
 #' The history of the dashboard's data repository
 #'
 #' Each change made to the repository that holds the dashboard's data files,
-#' as it stood on 2026-12-25.
+#' as it stood on 2026-12-26.
 #'
 #' @format A data frame: `when` (Hawaii time), `by` and `message`.
 #' @source github.com/kimbridges/dashboard-data

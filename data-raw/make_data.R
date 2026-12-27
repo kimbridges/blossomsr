@@ -266,11 +266,11 @@ dashboard_parts <- data.frame(
   computer_off = c(TRUE, TRUE, TRUE, TRUE, TRUE, FALSE),
   stringsAsFactors = FALSE)
 
-# the data repository's history as it stood on 2026-12-25 (github.com/kimbridges/dashboard-data), times in Hawaii
+# the data repository's history as it stood on 2026-12-26 (github.com/kimbridges/dashboard-data), times in Hawaii
 dashboard_commits <- data.frame(
-  when = c("2026-12-23 16:59", "2026-12-23 16:59", "2026-12-23 17:19", "2026-12-23 17:20", "2026-12-23 20:51", "2026-12-24 12:27", "2026-12-24 12:29"),
-  by = c("R on Kim's computer", "R on Kim's computer", "Claude in the cloud, testing a push", "R on Kim's computer", "the scheduled task", "R on Kim's computer", "R on Kim's computer"),
-  message = c("Initial commit", "First data file for the Cherry Japan dashboard", "Add the update script and README; record a forecast check (cloud push test)", "Refresh from R; keeps the cloud's forecast check", "Record forecast check: JMC 1st forecast (2026-12-17) still newest, no new rows", "Add cherry_dts.json: model settings, ranges, member years and this season's station readings", "README: describe cherry_dts.json"),
+  when = c("2026-12-23 16:59", "2026-12-23 16:59", "2026-12-23 17:19", "2026-12-23 17:20", "2026-12-23 20:51", "2026-12-24 12:27", "2026-12-24 12:29", "2026-12-26 16:17"),
+  by = c("R on Kim's computer", "R on Kim's computer", "Claude in the cloud, testing a push", "R on Kim's computer", "the scheduled task", "R on Kim's computer", "R on Kim's computer", "R on Kim's computer"),
+  message = c("Initial commit", "First data file for the Cherry Japan dashboard", "Add the update script and README; record a forecast check (cloud push test)", "Refresh from R; keeps the cloud's forecast check", "Record forecast check: JMC 1st forecast (2026-12-17) still newest, no new rows", "Add cherry_dts.json: model settings, ranges, member years and this season's station readings", "README: describe cherry_dts.json", "Places: Maruyama Park and Koishikawa's early trees added (42 rows); varieties source credited to Iijima 2004"),
   stringsAsFactors = FALSE)
 
 # old cherry trees and their ages (chapter "The Cherry Trees"); an age is given where no planting is on record
